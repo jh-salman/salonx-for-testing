@@ -1,0 +1,9 @@
+{
+  "mon": { "available": true, "startTime": "9:00 AM", "endTime": "6:00 PM" },
+  "tue": { "available": true, "startTime": "9:00 AM", "endTime": "6:00 PM" },
+  "wed": { "available": true, "startTime": "9:00 AM", "endTime": "6:00 PM" },
+  "thu": { "available": true, "startTime": "9:00 AM", "endTime": "6:00 PM" },
+  "fri": { "available": true, "startTime": "9:00 AM", "endTime": "6:00 PM" },
+  "sat": { "available": true, "startTime": "10:00 AM", "endTime": "4:00 PM" },
+  "sun": { "available": false, "startTime": "9:00 AM", "endTime": "6:00 PM" }
+}

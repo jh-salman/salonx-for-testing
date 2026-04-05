@@ -1,0 +1,6 @@
+[
+  { "id": "hair", "name": "Hair" },
+  { "id": "color", "name": "Color" },
+  { "id": "nails", "name": "Nails" },
+  { "id": "skincare", "name": "Skincare" }
+]

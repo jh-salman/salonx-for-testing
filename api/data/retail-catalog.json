@@ -1,0 +1,210 @@
+[
+  {
+    "id": "jw-rc-1",
+    "category": "Gloss/Toner",
+    "brand": "Jack Winn Pro",
+    "name": "LumiGloss Clear",
+    "price": 32,
+    "imageUrl": "https://cdn.raveretailer.com/32FD4738E9/2022/10/images/GSR_633b04c149f4d9683501664815825.jpg"
+  },
+  {
+    "id": "jw-rc-2",
+    "category": "Gloss/Toner",
+    "brand": "Jack Winn Pro",
+    "name": "LumiGloss Frost",
+    "price": 32,
+    "imageUrl": "https://cdn.raveretailer.com/32FD4738E9/2022/10/images/GSR_633b04c149f4d9683501664815825.jpg"
+  },
+  {
+    "id": "jw-rc-3",
+    "category": "Gloss/Toner",
+    "brand": "Jack Winn Pro",
+    "name": "LumiGloss Honey",
+    "price": 32,
+    "imageUrl": "https://cdn.raveretailer.com/32FD4738E9/2022/10/images/GSR_633b04c149f4d9683501664815825.jpg"
+  },
+  {
+    "id": "jw-rc-4",
+    "category": "Gloss/Toner",
+    "brand": "Jack Winn Pro",
+    "name": "LumiGloss Smoke",
+    "price": 32,
+    "imageUrl": "https://cdn.raveretailer.com/32FD4738E9/2022/10/images/GSR_633b04c149f4d9683501664815825.jpg"
+  },
+  {
+    "id": "jw-rc-5",
+    "category": "Gloss/Toner",
+    "brand": "Jack Winn Pro",
+    "name": "LumiGloss Champagne",
+    "price": 32,
+    "imageUrl": "https://cdn.raveretailer.com/32FD4738E9/2022/10/images/GSR_633b04c149f4d9683501664815825.jpg"
+  },
+  {
+    "id": "jw-rc-6",
+    "category": "Gloss/Toner",
+    "brand": "Jack Winn Pro",
+    "name": "LumiGloss Expreso",
+    "price": 32,
+    "imageUrl": "https://cdn.raveretailer.com/32FD4738E9/2022/10/images/GSR_633b04c149f4d9683501664815825.jpg"
+  },
+  {
+    "id": "jw-rc-7",
+    "category": "Gloss/Toner",
+    "brand": "Jack Winn Pro",
+    "name": "LumiGloss Fire",
+    "price": 32,
+    "imageUrl": "https://cdn.raveretailer.com/32FD4738E9/2022/10/images/GSR_633b04c149f4d9683501664815825.jpg"
+  },
+  {
+    "id": "jw-rc-8",
+    "category": "Gloss/Toner",
+    "brand": "Jack Winn Pro",
+    "name": "LumiGloss Brick",
+    "price": 32,
+    "imageUrl": "https://cdn.raveretailer.com/32FD4738E9/2022/10/images/GSR_633b04c149f4d9683501664815825.jpg"
+  },
+  {
+    "id": "jw-rc-9",
+    "category": "Shampoo",
+    "brand": "Jack Winn Pro",
+    "name": "Fix Shampoo",
+    "price": 28,
+    "imageUrl": "https://cdn.raveretailer.com/32FD4738E9/2022/10/images/1000x1000/GSR_633de2f9da7b51014561665003785.png"
+  },
+  {
+    "id": "jw-rc-10",
+    "category": "Conditioner",
+    "brand": "Jack Winn Pro",
+    "name": "Fix Conditioner",
+    "price": 28,
+    "imageUrl": "https://cdn.raveretailer.com/32FD4738E9/2022/10/images/1000x1000/GSR_633de2fe034e33555911665003790.png"
+  },
+  {
+    "id": "jw-rc-11",
+    "category": "Leave-In",
+    "brand": "Jack Winn Pro",
+    "name": "Fix Leave-In",
+    "price": 30,
+    "imageUrl": "https://cdn.raveretailer.com/32FD4738E9/2022/10/images/1000x1000/GSR_633de301a178d2739831665003793.jpg"
+  },
+  {
+    "id": "jw-rc-12",
+    "category": "Shine Serum",
+    "brand": "Jack Winn Pro",
+    "name": "PrimeShine",
+    "price": 34,
+    "imageUrl": "https://images.squarespace-cdn.com/content/v1/6021d8e0e856a911d791197f/b1e7e3ae-be23-49cb-8eb7-dd8d67c1d6ce/Jack-winn-Primeshine-kwstudio.bozeman.png"
+  },
+  {
+    "id": "jw-rc-13",
+    "category": "Humidity Armor",
+    "brand": "Jack Winn Pro",
+    "name": "Bam",
+    "price": 30,
+    "imageUrl": "https://images.squarespace-cdn.com/content/v1/6021d8e0e856a911d791197f/1614445837412-XKSPCP9CGK08JO4G5IVD/Jack-Winn_BAM-kwstudio.jpg"
+  },
+  {
+    "id": "jw-rc-14",
+    "category": "Boosting Cream",
+    "brand": "Jack Winn Pro",
+    "name": "Bawdy",
+    "price": 32,
+    "imageUrl": "https://cdn1.skinsafeproducts.com/photo/CA50554EE4AB58/large_1697191376.pngpng?1697191376="
+  },
+  {
+    "id": "jw-rc-15",
+    "category": "Shampoo",
+    "brand": "Jack Winn Pro",
+    "name": "BioBond Shampoo",
+    "price": 28,
+    "imageUrl": "https://cdn.raveretailer.com/32FD4738E9/2022/11/images/GSR_6372991b804591336101668458283.jpg"
+  },
+  {
+    "id": "jw-rc-16",
+    "category": "Conditioner",
+    "brand": "Jack Winn Pro",
+    "name": "BioBond Conditioner",
+    "price": 28,
+    "imageUrl": "https://i.ebayimg.com/images/g/pxEAAOSw8PFlJdD5/s-l400.jpg"
+  },
+  {
+    "id": "jw-rc-17",
+    "category": "Leave-In",
+    "brand": "Jack Winn Pro",
+    "name": "BioBond Leave-In",
+    "price": 30,
+    "imageUrl": "https://di2ponv0v5otw.cloudfront.net/posts/2024/05/26/665326b8147b9849fb1fa102/m_665326db20684744e1d4385d.jpg"
+  },
+  {
+    "id": "jw-rc-18",
+    "category": "Purple Shampoo",
+    "brand": "Jack Winn Pro",
+    "name": "Frost",
+    "price": 26,
+    "imageUrl": "https://cdn.raveretailer.com/32FD4738E9/2023/05/images/GSR_645bfcb48dfcf2654411683753668.jpg"
+  },
+  {
+    "id": "jw-rc-19",
+    "category": "Matte Paste",
+    "brand": "Jack Winn Pro",
+    "name": "DefiniClay",
+    "price": 24,
+    "imageUrl": "https://cdn.raveretailer.com/32FD4738E9/2022/11/images/GSR_6372991b804591336101668458283.jpg"
+  },
+  {
+    "id": "jw-rc-20",
+    "category": "Semi-Matte Wax",
+    "brand": "Jack Winn Pro",
+    "name": "DefiniFlex",
+    "price": 24,
+    "imageUrl": "https://cdn.raveretailer.com/32FD4738E9/2022/11/images/GSR_6372991b804591336101668458283.jpg"
+  },
+  {
+    "id": "jw-rc-21",
+    "category": "Shampoo",
+    "brand": "Jack Winn Pro",
+    "name": "Quench Shampoo",
+    "price": 28,
+    "imageUrl": "https://cdn.raveretailer.com/32FD4738E9/2022/10/images/1000x1000/GSR_633de3136fd7a7616611665003811.jpg"
+  },
+  {
+    "id": "jw-rc-22",
+    "category": "Conditioner",
+    "brand": "Jack Winn Pro",
+    "name": "Quench Conditioner",
+    "price": 28,
+    "imageUrl": "https://cdn.raveretailer.com/32FD4738E9/2022/11/images/1000x1000/GSR_6372b2a58b5825709281668464821.jpg"
+  },
+  {
+    "id": "jw-rc-23",
+    "category": "Leave-In Therapy",
+    "brand": "Jack Winn Pro",
+    "name": "VitaminSilk",
+    "price": 32,
+    "imageUrl": "https://cdn.raveretailer.com/32FD4738E9/2022/10/images/1000x1000/GSR_633de325c032f2595491665003829.jpg"
+  },
+  {
+    "id": "jw-rc-24",
+    "category": "Defining Cream",
+    "brand": "Jack Winn Pro",
+    "name": "DayDream",
+    "price": 30,
+    "imageUrl": "https://cdn.raveretailer.com/32FD4738E9/2023/05/images/GSR_647653c11b15a6356201685479889.jpg"
+  },
+  {
+    "id": "jw-rc-25",
+    "category": "Volumizing Mousse",
+    "brand": "Jack Winn Pro",
+    "name": "LiftUp",
+    "price": 28,
+    "imageUrl": "https://cdn.raveretailer.com/32FD4738E9/2022/11/images/GSR_6372991b804591336101668458283.jpg"
+  },
+  {
+    "id": "jw-rc-26",
+    "category": "Strong Hold Hairspray",
+    "brand": "Jack Winn Pro",
+    "name": "MindBlown",
+    "price": 22,
+    "imageUrl": "https://cdn.raveretailer.com/32FD4738E9/2022/10/images/GSR_633de30e9d52c688161665003806.jpg"
+  }
+]
